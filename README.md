@@ -1,4 +1,4 @@
-# Hush Security — Claude Skills Library
+# Claude Skills Library
 
 A curated collection of battle-tested patterns and reusable skills for building production apps with Claude Code.
 
